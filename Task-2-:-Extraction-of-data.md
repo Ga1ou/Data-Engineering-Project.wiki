@@ -40,3 +40,7 @@ url = "https://web.archive.org/web/20230908091635/https://en.wikipedia.org/wiki/
 table_attribs = {"class": "wikitable"} 
 extract(url, table_attribs)
 ```
+Result:
+
+
+![image](https://github.com/Ga1ou/Data-Engineering-Project/assets/68077417/44f2217c-273d-4056-ae5c-d42998f7d8e9)
