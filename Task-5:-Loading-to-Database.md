@@ -1,4 +1,4 @@
-'''
+```
 def run_query(query_statement, sql_connection):
     This function runs the query on the database table and
     prints the output on the terminal. Function returns nothing. 
@@ -12,7 +12,7 @@ def run_query(query_statement, sql_connection):
 query_statement = f"SELECT * FROM Largest_banks"
 run_query(query_statement, conn)
 
-'''
+```
 
 ### Output:
 
